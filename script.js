@@ -51,13 +51,14 @@ navLinksEl.querySelectorAll('.nav-link').forEach(l => l.addEventListener('click'
 // ---- Project filter tabs ----
 const filterBtns   = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.project-card');
+const gisCards     = document.querySelectorAll('#projects-grid .project-card');
 
 filterBtns.forEach(btn => {
   btn.addEventListener('click', () => {
     filterBtns.forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     const filter = btn.dataset.filter;
-    projectCards.forEach((card, i) => {
+    gisCards.forEach((card, i) => {
       const cats = card.dataset.category || '';
       const show = filter === 'all' || cats.includes(filter);
       card.classList.toggle('hidden', !show);
@@ -82,6 +83,7 @@ const modalTitle  = document.getElementById('modal-title');
 const modalDesc   = document.getElementById('modal-desc');
 const modalFinding= document.getElementById('modal-finding');
 const modalTools  = document.getElementById('modal-tools');
+const modalDetails= document.getElementById('modal-details');
 const btnClose    = document.getElementById('modal-close');
 const btnPrev     = document.getElementById('gallery-prev');
 const btnNext     = document.getElementById('gallery-next');
@@ -106,9 +108,12 @@ function openModal(card) {
   modalBadge.innerHTML  = badge   ? badge.outerHTML   : '';
   modalMeta.textContent = meta    ? meta.textContent  : '';
   modalTitle.textContent= title   ? title.textContent : '';
-  modalDesc.textContent = desc    ? desc.textContent  : '';
+  modalDesc.innerHTML   = desc    ? desc.innerHTML    : '';
   modalFinding.innerHTML= finding ? `<span class="finding-label">Key Finding</span>${finding.querySelector('p') ? finding.querySelector('p').outerHTML : ''}` : '';
   modalTools.innerHTML  = tools   ? tools.innerHTML   : '';
+  const details = card.querySelector('.project-details');
+  modalDetails.innerHTML = details ? details.innerHTML : '';
+  modalDetails.style.display = details ? '' : 'none';
 
   if (!finding) modalFinding.style.display = 'none';
   else modalFinding.style.display = '';

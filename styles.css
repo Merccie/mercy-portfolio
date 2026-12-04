@@ -1352,3 +1352,14 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
   .about-left   { flex-direction: column; }
   .profile-photo-wrap { width: 100%; height: auto; aspect-ratio: 3/4; max-width: 200px; margin: 0 auto; }
 }
+
+/* ---- LCA section ---- */
+.lca { background: var(--bg-2); }
+.lca-grid { grid-template-columns: repeat(2, 1fr); }
+.project-details { display: none; }
+.modal-details { margin: 1rem 0; font-size: 0.9rem; line-height: 1.55; }
+.modal-details h4 { margin: 0.9rem 0 0.4rem; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.75; }
+.modal-details ul { margin: 0; padding-left: 1.1rem; }
+.modal-details li { margin-bottom: 0.35rem; }
+@media (max-width: 760px) { .lca-grid { grid-template-columns: 1fr; } }
+.modal-details ul { list-style: disc; }

@@ -17,7 +17,8 @@
       <a href="#hero" class="nav-logo">MA</a>
       <nav class="nav-links" id="nav-links">
         <a href="#about" class="nav-link">About</a>
-        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#projects" class="nav-link">GIS</a>
+        <a href="#lca" class="nav-link">LCA</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#contact" class="nav-link">Contact</a>
@@ -37,7 +38,7 @@
       <div class="orb orb-3"></div>
     </div>
     <div class="hero-content">
-      <div class="hero-badge">GIS Portfolio &nbsp;·&nbsp; Environmental Science &nbsp;·&nbsp; New Jersey</div>
+      <div class="hero-badge">GIS &nbsp;·&nbsp; Life Cycle Assessment &nbsp;·&nbsp; Environmental Science</div>
       <h1 class="hero-name">Mercy <span class="accent">Atolagbe</span></h1>
       <p class="hero-title">Environmental Scientist &amp; Geospatial Analyst</p>
       <p class="hero-subtitle">
@@ -46,7 +47,7 @@
       </p>
       <div class="hero-tags">
         <span>ArcGIS Pro</span><span>Remote Sensing</span><span>Weighted Overlay</span>
-        <span>Raster Analysis</span><span>Cartographic Design</span><span>QGIS</span><span>Clean Energy GIS</span>
+        <span>Raster Analysis</span><span>Cartographic Design</span><span>QGIS</span><span>Clean Energy GIS</span><span>SimaPro LCA</span>
       </div>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -331,6 +332,103 @@
     </div>
   </section>
 
+
+  <!-- ========== LCA ========== -->
+  <section class="section projects lca" id="lca">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Portfolio</span>
+        <h2>Life Cycle <span class="accent">Assessment</span></h2>
+        <p class="section-sub">Cradle-to-grave studies built in SimaPro to ISO 14040/44. Click a study for figures and method details.</p>
+      </div>
+
+      <div class="projects-grid lca-grid">
+
+        <!-- LCA 1 -->
+        <article class="project-card"
+          data-images="images/lca-osw-baseline-contributions.jpg,images/lca-osw-baseline-sankey.jpg,images/lca-osw-aluminum-contributions.jpg,images/lca-osw-aluminum-sankey.jpg"
+          data-captions="Baseline: process contributions by impact category,Baseline: fine particulate matter by process (Tier 2 Sankey),Aluminum conductors: process contributions by impact category,Aluminum conductors: fine particulate matter by process (Tier 2 Sankey)">
+          <div class="card-thumb">
+            <img src="images/lca-osw-baseline-sankey.jpg" alt="Offshore wind fine particulate matter Sankey diagram" />
+            <div class="card-thumb-overlay">
+              <span class="img-count-badge">4 figures</span>
+              <span class="view-label">View Study</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="project-badge"><span class="star">&#9733;</span> Individual Study</div>
+            <div class="project-meta">Life Cycle Assessment &nbsp;·&nbsp; EAES 599 &nbsp;·&nbsp; March 2026</div>
+            <h3 class="project-title">Offshore Wind Farm LCA: Fine Particulate Matter Hotspots and Cable Material Substitution</h3>
+            <p class="project-desc">Cradle-to-grave LCA of a 1,575 MW offshore wind farm modeled on Atlantic Shores South (105 × 15 MW turbines, 25-year life), measured per kWh delivered to the onshore grid. The study centers on fine particulate matter, an impact category offshore wind assessments have examined less closely than global warming.</p>
+            <div class="project-finding">
+              <span class="finding-label">Key Finding</span>
+              <p>Copper cathode production drives 39.5% of the system&rsquo;s fine particulate matter, making the cable system nearly as burdensome as the turbines (41.3% vs. 56.5%). Switching all four cable systems to aluminum conductors cut total fine particulate matter by 31.5%.</p>
+            </div>
+            <div class="project-details">
+              <h4>Method</h4>
+              <ul>
+                <li>SimaPro 9.5, Ecoinvent 3.11 (cut-off), ReCiPe 2016 Midpoint (H)</li>
+                <li>Functional unit: 1 kWh delivered to the onshore grid; 137.97 million MWh lifetime output at 40% capacity factor</li>
+                <li>Custom PJM grid mix built from current generation data (42.4% natural gas, 29.8% nuclear, 18.0% coal)</li>
+                <li>Sensitivity analysis: aluminum replaces copper in the inter-array, inter-link, export HVDC and landfall export cables. Aluminum needs 1.64&times; the cross-section for the same current but is far less dense, so 13,607 t of copper becomes 6,532 t of aluminum. Turbine-internal copper was left unchanged, where aluminum&rsquo;s corrosion and connection-reliability limits rule it out.</li>
+              </ul>
+              <h4>Results</h4>
+              <ul>
+                <li>Global warming: 1.16 &times; 10<sup>&minus;2</sup> kg CO<sub>2</sub>-eq per kWh</li>
+                <li>Fine particulate matter: 3.80 &rarr; 2.60 &times; 10<sup>&minus;5</sup> kg PM<sub>2.5</sub>-eq per kWh with aluminum conductors</li>
+                <li>Power transmission&rsquo;s share of fine particulate matter fell from 41.3% to 16.9%, leaving the turbine&rsquo;s copper and steel as the next reduction target</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span>SimaPro 9.5</span><span>Ecoinvent 3.11</span><span>ReCiPe 2016</span><span>Contribution Analysis</span><span>Sensitivity Analysis</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- LCA 2 -->
+        <article class="project-card"
+          data-images="images/lca-gshp-sf-contributions.png,images/lca-gshp-sf-normalization.png,images/lca-gshp-sf-sankey-gwp.png,images/lca-gshp-sf-sankey-hct.png"
+          data-captions="Single-family system: process contributions by impact category,Single-family system: normalized impacts (World 2010 H),Single-family system: global warming by process (Sankey),Single-family system: human carcinogenic toxicity by process (Sankey)">
+          <div class="card-thumb">
+            <img src="images/lca-gshp-sf-contributions.png" alt="GSHP single-family process contribution chart" />
+            <div class="card-thumb-overlay">
+              <span class="img-count-badge">4 figures</span>
+              <span class="view-label">View Study</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="project-badge">Team Study &nbsp;·&nbsp; 3 members</div>
+            <div class="project-meta">Life Cycle Assessment &nbsp;·&nbsp; EAES 499 &nbsp;·&nbsp; April 2026</div>
+            <h3 class="project-title">Ground Source Heat Pumps Across Three New Jersey Housing Types</h3>
+            <p class="project-desc">Cradle-to-grave LCA comparing ground source heat pump systems for a single-family home, a duplex and a four-unit multifamily building, extending the Smith et al. (2021) SimaPro model. I modeled the single-family system: 2,331 sq ft, a 12.3 kW (3.5-ton) heat pump and two 80 m boreholes.</p>
+            <div class="project-finding">
+              <span class="finding-label">Key Finding</span>
+              <p>Grid electricity drives most impact categories: operation accounts for 94.1% of the single-family system&rsquo;s global warming impact (0.117 kg CO<sub>2</sub>-eq per kWh). Human carcinogenic toxicity, not global warming, is the largest normalized impact.</p>
+            </div>
+            <div class="project-details">
+              <h4>Method</h4>
+              <ul>
+                <li>SimaPro, Ecoinvent 3.11, ReCiPe 2016 Midpoint (H), 18 impact categories</li>
+                <li>Functional unit: annual space heating and cooling delivered over a 25-year life (21.2 MWh/yr for the single-family home)</li>
+                <li>PJM grid mix updated to 2026 data: 47.3% natural gas, 29.8% nuclear, 14.6% coal, 8.3% renewables</li>
+              </ul>
+              <h4>Results</h4>
+              <ul>
+                <li>Installation dominates freshwater (70.4%) and marine (69.5%) ecotoxicity, from heat pump copper and R-134a refrigerant</li>
+                <li>End-of-life stays below 2% in every category</li>
+                <li>Team result: per household, the four-unit building carries about 28% of the single-family toxicity burden, because units share one heat pump and borehole field</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span>SimaPro</span><span>Ecoinvent 3.11</span><span>ReCiPe 2016</span><span>Normalization</span><span>PJM Grid Mix</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ========== SKILLS ========== -->
   <section class="section skills" id="skills">
     <div class="container">
@@ -528,6 +626,7 @@
         <h2 class="modal-title" id="modal-title"></h2>
         <p class="modal-desc" id="modal-desc"></p>
         <div class="modal-finding" id="modal-finding"></div>
+        <div class="modal-details" id="modal-details"></div>
         <div class="modal-tools" id="modal-tools"></div>
       </div>
     </div>
