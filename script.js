@@ -109,7 +109,7 @@ function openModal(card) {
   modalMeta.textContent = meta    ? meta.textContent  : '';
   modalTitle.textContent= title   ? title.textContent : '';
   modalDesc.innerHTML   = desc    ? desc.innerHTML    : '';
-  modalFinding.innerHTML= finding ? `<span class="finding-label">Key Finding</span>${finding.querySelector('p') ? finding.querySelector('p').outerHTML : ''}` : '';
+  modalFinding.innerHTML= finding ? `<span class="finding-label">${finding.querySelector('.finding-label') ? finding.querySelector('.finding-label').textContent : 'Key Finding'}</span>${finding.querySelector('p') ? finding.querySelector('p').outerHTML : ''}` : '';
   modalTools.innerHTML  = tools   ? tools.innerHTML   : '';
   const details = card.querySelector('.project-details');
   modalDetails.innerHTML = details ? details.innerHTML : '';

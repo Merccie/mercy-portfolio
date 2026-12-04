@@ -1363,3 +1363,4 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
 .modal-details li { margin-bottom: 0.35rem; }
 @media (max-width: 760px) { .lca-grid { grid-template-columns: 1fr; } }
 .modal-details ul { list-style: disc; }
+.pm { background: var(--bg); }

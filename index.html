@@ -19,6 +19,7 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#projects" class="nav-link">GIS</a>
         <a href="#lca" class="nav-link">LCA</a>
+        <a href="#pm" class="nav-link">PM</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#contact" class="nav-link">Contact</a>
@@ -346,12 +347,12 @@
 
         <!-- LCA 1 -->
         <article class="project-card"
-          data-images="images/lca-osw-baseline-contributions.jpg,images/lca-osw-baseline-sankey.jpg,images/lca-osw-aluminum-contributions.jpg,images/lca-osw-aluminum-sankey.jpg"
-          data-captions="Baseline: process contributions by impact category,Baseline: fine particulate matter by process (Tier 2 Sankey),Aluminum conductors: process contributions by impact category,Aluminum conductors: fine particulate matter by process (Tier 2 Sankey)">
+          data-images="images/lca-osw-gwp-contributions.png,images/lca-osw-baseline-contributions.jpg,images/lca-osw-baseline-sankey.jpg,images/lca-osw-aluminum-contributions.jpg,images/lca-osw-aluminum-sankey.jpg,images/lca-osw-gwp-sankey-tier1.png,images/lca-osw-gwp-sankey-tier2.png"
+          data-captions="Baseline: contributions by life cycle stage across 18 impact categories (global warming shown),Baseline: fine particulate matter by life cycle stage,Baseline: fine particulate matter by process (Tier 2 Sankey),Aluminum conductors: contributions by life cycle stage (fine particulate matter shown),Aluminum conductors: fine particulate matter by process (Tier 2 Sankey),Baseline: global warming by life cycle stage (Tier 1 Sankey),Baseline: global warming by process (Tier 2 Sankey)">
           <div class="card-thumb">
-            <img src="images/lca-osw-baseline-sankey.jpg" alt="Offshore wind fine particulate matter Sankey diagram" />
+            <img src="images/lca-osw-gwp-contributions.png" alt="Offshore wind LCA process contributions by impact category" />
             <div class="card-thumb-overlay">
-              <span class="img-count-badge">4 figures</span>
+              <span class="img-count-badge">7 figures</span>
               <span class="view-label">View Study</span>
             </div>
           </div>
@@ -374,7 +375,7 @@
               </ul>
               <h4>Results</h4>
               <ul>
-                <li>Global warming: 1.16 &times; 10<sup>&minus;2</sup> kg CO<sub>2</sub>-eq per kWh</li>
+                <li>Global warming: 1.16 &times; 10<sup>&minus;2</sup> kg CO<sub>2</sub>-eq per kWh, 80.1% from the turbine and 13.3% from power transmission. The cable hotspot only shows up in the fine particulate analysis.</li>
                 <li>Fine particulate matter: 3.80 &rarr; 2.60 &times; 10<sup>&minus;5</sup> kg PM<sub>2.5</sub>-eq per kWh with aluminum conductors</li>
                 <li>Power transmission&rsquo;s share of fine particulate matter fell from 41.3% to 16.9%, leaving the turbine&rsquo;s copper and steel as the next reduction target</li>
               </ul>
@@ -421,6 +422,104 @@
             </div>
             <div class="project-tools">
               <span>SimaPro</span><span>Ecoinvent 3.11</span><span>ReCiPe 2016</span><span>Normalization</span><span>PJM Grid Mix</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== PROJECT MANAGEMENT ========== -->
+  <section class="section projects pm" id="pm">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Portfolio</span>
+        <h2>Project <span class="accent">Management</span></h2>
+        <p class="section-sub">Self-directed case studies built on training scenarios and worked gate by gate. The deliverables are my own; the projects are not client work. Both are in progress and will be updated at closure.</p>
+      </div>
+
+      <div class="projects-grid lca-grid">
+
+        <!-- PM 1 -->
+        <article class="project-card"
+          data-images="images/pm-compressor-schedule.png,images/pm-compressor-cutover.png"
+          data-captions="Integrated schedule and critical path at the Plan Gate,Hour-by-hour plan for the single ~96-hour outage">
+          <div class="card-thumb">
+            <img src="images/pm-compressor-cutover.png" alt="96-hour outage cutover plan" />
+            <div class="card-thumb-overlay">
+              <span class="img-count-badge">2 figures</span>
+              <span class="view-label">View Case Study</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="project-badge">Applied Case Study &nbsp;·&nbsp; In progress</div>
+            <div class="project-meta">Project Management &nbsp;·&nbsp; Midstream Oil &amp; Gas &nbsp;·&nbsp; 2026</div>
+            <h3 class="project-title">$31.5M Brownfield Compressor Tie-In at an Operating Gas Station</h3>
+            <p class="project-desc">Tying a new ~5,000 HP turbine-compressor unit into a live station in northwest Alberta, through three separately contracted vendors (construction, equipment, controls) whose scopes meet at one tie-in point. Charter and Plan gates delivered; SteerCo update and closure to follow.</p>
+            <div class="project-finding">
+              <span class="finding-label">Core Challenge</span>
+              <p>No contract owned the seam between the three vendors, and the cut-in had to fit one fixed ~96-hour outage. I made the seam the project manager&rsquo;s responsibility, built the integrated schedule backward from the outage, and made regulatory facility-licence approval a hard gate before tie-in.</p>
+            </div>
+            <div class="project-details">
+              <h4>Deliverables to date</h4>
+              <ul>
+                <li>Project charter: scope, objectives, stakeholder map with decision rights, top risks, budget, milestones and change-approval thresholds</li>
+                <li>Project plan: integrated critical path, interface register with one accountable owner per interface point, and an hour-by-hour outage cutover plan with hold points</li>
+                <li>Assumptions, dependencies and constraints logs; risk register with triggers; resource plan; communications matrix; transition-to-support plan</li>
+              </ul>
+              <h4>Key decisions</h4>
+              <ul>
+                <li>Loop checks moved ahead of the outage, with a protected 12-hour margin behind the controls cutover so it is never rushed to recover time</li>
+                <li>Equipment vendor&rsquo;s I/O list to the controls integrator tracked as a dated cross-vendor dependency</li>
+                <li>Alberta Energy Regulator Directive 056 approval placed on the critical path as a hard gate</li>
+                <li>Contingency of $1.2M (~3.8%) flagged as thin against a 5&ndash;10% norm for brownfield capital work</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span>Project Charter</span><span>Critical Path</span><span>Interface Register</span><span>RACI</span><span>RAID Log</span><span>Cutover Planning</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PM 2 -->
+        <article class="project-card"
+          data-images="images/pm-water-schedule.png,images/pm-water-budget.png"
+          data-captions="Integrated schedule and critical path at the Plan Gate,Capital baseline by line item with contingency flagged">
+          <div class="card-thumb">
+            <img src="images/pm-water-schedule.png" alt="Water-reuse integrated schedule" />
+            <div class="card-thumb-overlay">
+              <span class="img-count-badge">2 figures</span>
+              <span class="view-label">View Case Study</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="project-badge">Applied Case Study &nbsp;·&nbsp; In progress</div>
+            <div class="project-meta">Project Management &nbsp;·&nbsp; Industrial Water Reuse &nbsp;·&nbsp; 2026</div>
+            <h3 class="project-title">$19.4M Water-Reuse System at an Operating Brewery</h3>
+            <p class="project-desc">Delivering a membrane bioreactor and reverse osmosis system that recycles about 30% of a brewery&rsquo;s process water while production continues. Charter and Plan gates delivered; SteerCo update and closure to follow.</p>
+            <div class="project-finding">
+              <span class="finding-label">Core Challenge</span>
+              <p>A pilot had already proven the treatment train; the delivery risk sat with people, permit and plant. I built the plan around a brewmaster&rsquo;s blind sensory panel as a hard go/no-go gate, a discharge-permit modification on a ~14-month clock the project cannot accelerate, and tie-ins limited to planned maintenance windows.</p>
+            </div>
+            <div class="project-details">
+              <h4>Deliverables to date</h4>
+              <ul>
+                <li>Project charter: scope, objectives, stakeholder map with decision rights, top risks, budget, milestones and change-approval thresholds</li>
+                <li>Project plan: integrated schedule with critical path, staged sensory-validation strategy, permit sequencing, and an operator training-into-handover plan</li>
+                <li>Assumptions, dependencies and constraints logs; risk register with triggers; communications matrix; roles and responsibilities</li>
+              </ul>
+              <h4>Key decisions</h4>
+              <ul>
+                <li>Final commissioning sequenced behind the modified discharge permit</li>
+                <li>Sensory validation staged: bench panels on a blend built with brewing quality, then a final blind triangle-test panel at commissioning</li>
+                <li>Operators trained from Day 8 rather than at handover, with reuse alarms on the SCADA they already use</li>
+                <li>Contingency of $0.6M (~3%) flagged as thin against a 5&ndash;10% norm; any taste or permit risk escalates immediately, regardless of size</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span>Project Charter</span><span>Integrated Schedule</span><span>Risk Register</span><span>Stakeholder Mapping</span><span>Communications Matrix</span>
             </div>
           </div>
         </article>
