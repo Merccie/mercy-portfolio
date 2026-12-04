@@ -1364,3 +1364,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
 @media (max-width: 760px) { .lca-grid { grid-template-columns: 1fr; } }
 .modal-details ul { list-style: disc; }
 .pm { background: var(--bg); }
+.lca .card-thumb, .pm .card-thumb { background: #ffffff; }
+.lca .card-thumb img, .pm .card-thumb img { object-fit: contain; }
+.extras-list .pub-link { display: inline; margin-left: 4px; }
+.edu-info em a { color: inherit; border-bottom: 1px solid rgba(82,183,136,0.3); }
+@media (max-width: 760px) { .hero-scroll-hint { display: none; } }
