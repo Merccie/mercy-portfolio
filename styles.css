@@ -1369,3 +1369,18 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
 .extras-list .pub-link { display: inline; margin-left: 4px; }
 .edu-info em a { color: inherit; border-bottom: 1px solid rgba(82,183,136,0.3); }
 @media (max-width: 760px) { .hero-scroll-hint { display: none; } }
+
+/* ---- GIS grid: six full cards, then four compact cards in the last row ---- */
+@media (min-width: 1025px) {
+  #projects-grid { grid-template-columns: repeat(12, 1fr); }
+  #projects-grid .project-card { grid-column: span 4; }
+  #projects-grid .project-card.compact { grid-column: span 3; }
+}
+.project-card.compact .card-body { padding: 16px; gap: 8px; }
+.project-card.compact .project-title { font-size: 0.9rem; }
+.project-card.compact .project-meta { font-size: 0.7rem; }
+.project-card.compact .project-desc {
+  font-size: 0.8rem; line-height: 1.55;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.project-card.compact .project-tools { display: none; }
