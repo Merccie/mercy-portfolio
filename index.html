@@ -174,13 +174,13 @@
           <div class="card-body">
             <div class="project-meta">Spatial Overlay &nbsp;·&nbsp; New Jersey &nbsp;·&nbsp; 2026</div>
             <h3 class="project-title">GSHP Suitability and Overburdened Communities in New Jersey</h3>
-            <p class="project-desc">Overlay of the thesis GSHP suitability zones with NJDEP&rsquo;s Overburdened Communities layer under the New Jersey Environmental Justice Law, measuring how much of each suitability class falls inside a designated community.</p>
+            <p class="project-desc">Converted the thesis suitability raster to polygons, dissolved them by class and ran Tabulate Intersection against NJDEP&rsquo;s Overburdened Communities layer under the New Jersey Environmental Justice Law, giving the share of each class&rsquo;s area inside a designated community.</p>
             <div class="project-finding">
               <span class="finding-label">Key Finding</span>
               <p>37.52% of high-suitability area lies in overburdened communities, against 31.41% of low and 14.12% of moderate. The eight high-suitability counties hold 2,434 of the state&rsquo;s 3,752 overburdened block groups.</p>
             </div>
             <div class="project-tools">
-              <span>ArcGIS Pro</span><span>Tabulate Intersection</span><span>Dissolve</span><span>NJDEP EJMAP</span>
+              <span>ArcGIS Pro</span><span>Raster to Polygon</span><span>Dissolve</span><span>Repair Geometry</span><span>Tabulate Intersection</span><span>NJDEP EJMAP</span>
             </div>
           </div>
         </article>
@@ -197,13 +197,13 @@
           <div class="card-body">
             <div class="project-meta">Spatial Overlay &nbsp;·&nbsp; New Jersey &nbsp;·&nbsp; 2026</div>
             <h3 class="project-title">GSHP Suitability and Groundwater Contamination in New Jersey</h3>
-            <p class="project-desc">Overlay of the thesis GSHP suitability zones with NJDEP&rsquo;s Currently Known Extent (CKE) of groundwater contamination, testing whether contamination belongs in the suitability model.</p>
+            <p class="project-desc">Converted the thesis suitability raster to polygons, dissolved them by class and ran Tabulate Intersection against NJDEP&rsquo;s Currently Known Extent (CKE) of groundwater contamination, testing whether contamination belongs in the suitability model.</p>
             <div class="project-finding">
               <span class="finding-label">Key Finding</span>
               <p>Overlap stays near 1% in every class (low 1.09%, moderate 0.53%, high 0.92%). Contamination is a site-screening step before drilling, not a weighted suitability criterion.</p>
             </div>
             <div class="project-tools">
-              <span>ArcGIS Pro</span><span>Tabulate Intersection</span><span>Raster to Polygon</span><span>Dissolve</span><span>NJDEP CKE</span>
+              <span>ArcGIS Pro</span><span>Raster to Polygon</span><span>Dissolve</span><span>Repair Geometry</span><span>Tabulate Intersection</span><span>NJDEP CKE</span>
             </div>
           </div>
         </article>
@@ -284,7 +284,7 @@
           <div class="card-body">
             <div class="project-meta">Change Detection &nbsp;·&nbsp; Burn Severity Mapping</div>
             <h3 class="project-title">Montana Wildfire Burn Severity dNBR Analysis, Glacier National Park</h3>
-            <p class="project-desc">Calculated the differenced Normalized Burn Ratio from pre- and post-fire Landsat 8 imagery to classify wildfire burn severity. Vectorized fire perimeter polygons and published via ArcGIS Pro Suitability Modeler workflow.</p>
+            <p class="project-desc">Calculated the differenced Normalized Burn Ratio from pre- and post-fire Landsat 8 imagery to classify wildfire burn severity. Vectorized fire perimeter polygons from the raster burn extent, then worked through the ArcGIS Pro Suitability Modeler and web layer publishing workflow.</p>
             <div class="project-tools">
               <span>ArcGIS Pro</span><span>Landsat 8</span><span>Raster Calculator</span><span>dNBR</span><span>Burn Severity Classification</span>
             </div>
