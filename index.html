@@ -73,7 +73,7 @@
             <img src="images/profile.jpeg" alt="Mercy Atolagbe" class="profile-photo" />
           </div>
           <div class="about-stats">
-            <div class="stat"><span class="stat-num">10</span><span class="stat-label">GIS Projects</span></div>
+            <div class="stat"><span class="stat-num">12</span><span class="stat-label">GIS Projects</span></div>
             <div class="stat"><span class="stat-num">2</span><span class="stat-label">LCA Studies</span></div>
             <div class="stat"><span class="stat-num">3</span><span class="stat-label">Degrees</span></div>
             <div class="stat"><span class="stat-num">3.9</span><span class="stat-label">GPA</span></div>
@@ -158,6 +158,52 @@
             </div>
             <div class="project-tools">
               <span>ArcGIS Pro</span><span>Weighted Overlay</span><span>Raster Reclassification</span><span>Zonal Statistics</span><span>ACS Census</span><span>NJDEP Geology</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="featured spatial-analysis"
+          data-images="images/gshp-ej-overlap.jpg"
+          data-captions="GSHP Suitability Zones: Overlap with Overburdened Communities Under the NJ Environmental Justice Law">
+          <div class="card-thumb">
+            <img src="images/gshp-ej-overlap.jpg" style="object-position: 50% 28%;" alt="GSHP suitability zones overlaid with New Jersey overburdened communities" />
+            <div class="card-thumb-overlay">
+              <span class="view-label">View Project</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="project-meta">Spatial Overlay &nbsp;·&nbsp; New Jersey &nbsp;·&nbsp; 2026</div>
+            <h3 class="project-title">GSHP Suitability and Overburdened Communities in New Jersey</h3>
+            <p class="project-desc">Overlay of the thesis GSHP suitability zones with NJDEP&rsquo;s Overburdened Communities layer under the New Jersey Environmental Justice Law, measuring how much of each suitability class falls inside a designated community.</p>
+            <div class="project-finding">
+              <span class="finding-label">Key Finding</span>
+              <p>37.52% of high-suitability area lies in overburdened communities, against 31.41% of low and 14.12% of moderate. The eight high-suitability counties hold 2,434 of the state&rsquo;s 3,752 overburdened block groups.</p>
+            </div>
+            <div class="project-tools">
+              <span>ArcGIS Pro</span><span>Tabulate Intersection</span><span>Dissolve</span><span>NJDEP EJMAP</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="featured spatial-analysis"
+          data-images="images/gshp-cke-overlap.jpg"
+          data-captions="GSHP Suitability Zones: Overlap with Currently Known Extent of Groundwater Contamination">
+          <div class="card-thumb">
+            <img src="images/gshp-cke-overlap.jpg" alt="GSHP suitability zones overlaid with known groundwater contamination areas" />
+            <div class="card-thumb-overlay">
+              <span class="view-label">View Project</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="project-meta">Spatial Overlay &nbsp;·&nbsp; New Jersey &nbsp;·&nbsp; 2026</div>
+            <h3 class="project-title">GSHP Suitability and Groundwater Contamination in New Jersey</h3>
+            <p class="project-desc">Overlay of the thesis GSHP suitability zones with NJDEP&rsquo;s Currently Known Extent (CKE) of groundwater contamination, testing whether contamination belongs in the suitability model.</p>
+            <div class="project-finding">
+              <span class="finding-label">Key Finding</span>
+              <p>Overlap stays near 1% in every class (low 1.09%, moderate 0.53%, high 0.92%). Contamination is a site-screening step before drilling, not a weighted suitability criterion.</p>
+            </div>
+            <div class="project-tools">
+              <span>ArcGIS Pro</span><span>Tabulate Intersection</span><span>Raster to Polygon</span><span>Dissolve</span><span>NJDEP CKE</span>
             </div>
           </div>
         </article>

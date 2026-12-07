@@ -1370,11 +1370,10 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
 .edu-info em a { color: inherit; border-bottom: 1px solid rgba(82,183,136,0.3); }
 @media (max-width: 760px) { .hero-scroll-hint { display: none; } }
 
-/* ---- GIS grid: six full cards, then four compact cards in the last row ---- */
+/* ---- GIS grid: three rows of four; the last row uses compact cards ---- */
 @media (min-width: 1025px) {
-  #projects-grid { grid-template-columns: repeat(12, 1fr); }
-  #projects-grid .project-card { grid-column: span 4; }
-  #projects-grid .project-card.compact { grid-column: span 3; }
+  #projects-grid { grid-template-columns: repeat(4, 1fr); }
+  #projects-grid .project-card { grid-column: span 1; }
 }
 .project-card.compact .card-body { padding: 16px; gap: 8px; }
 .project-card.compact .project-title { font-size: 0.9rem; }
