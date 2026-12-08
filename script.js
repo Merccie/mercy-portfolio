@@ -75,6 +75,14 @@ filterBtns.forEach(btn => {
 // ---- Project Modal ----
 const overlay     = document.getElementById('modal-overlay');
 const modalImg    = document.getElementById('modal-img');
+const isVideo = src => /\.(mp4|webm|mov)$/i.test(src);
+const modalVideo = document.createElement('video');
+modalVideo.className = 'modal-img';
+modalVideo.controls = true;
+modalVideo.playsInline = true;
+modalVideo.preload = 'metadata';
+modalVideo.style.display = 'none';
+modalImg.insertAdjacentElement('afterend', modalVideo);
 const modalCaption= document.getElementById('modal-caption');
 const modalThumbs = document.getElementById('modal-thumbs');
 const modalBadge  = document.getElementById('modal-badge-wrap');
@@ -124,7 +132,9 @@ function openModal(card) {
     galleryImages.forEach((src, i) => {
       const thumb = document.createElement('div');
       thumb.className = 'modal-thumb' + (i === 0 ? ' active' : '');
-      thumb.innerHTML = `<img src="${src}" alt="Thumbnail ${i+1}" loading="lazy" />`;
+      thumb.innerHTML = isVideo(src)
+        ? `<span class="modal-thumb-video" aria-label="Video">&#9654;</span>`
+        : `<img src="${src}" alt="Thumbnail ${i+1}" loading="lazy" />`;
       thumb.addEventListener('click', () => setGalleryIndex(i));
       modalThumbs.appendChild(thumb);
     });
@@ -136,6 +146,7 @@ function openModal(card) {
 }
 
 function closeModal() {
+  modalVideo.pause();
   overlay.classList.remove('open');
   document.body.style.overflow = '';
 }
@@ -152,8 +163,18 @@ function setGalleryIndex(i) {
 function renderGalleryImage() {
   const src = galleryImages[galleryIndex] || '';
   const cap = galleryCaptions[galleryIndex] || '';
-  modalImg.src = src;
-  modalImg.alt = cap;
+  if (isVideo(src)) {
+    modalImg.style.display = 'none';
+    modalVideo.style.display = '';
+    if (modalVideo.getAttribute('src') !== src) modalVideo.src = src;
+    modalVideo.setAttribute('aria-label', cap);
+  } else {
+    modalVideo.pause();
+    modalVideo.style.display = 'none';
+    modalImg.style.display = '';
+    modalImg.src = src;
+    modalImg.alt = cap;
+  }
   modalCaption.textContent = cap;
   btnPrev.classList.toggle('hidden', galleryIndex === 0);
   btnNext.classList.toggle('hidden', galleryIndex === galleryImages.length - 1);
