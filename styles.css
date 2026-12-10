@@ -387,8 +387,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
 
 .about-grid {
   display: grid;
-  grid-template-columns: 280px 1fr;
-  gap: 64px;
+  grid-template-columns: 400px 1fr;
+  gap: 56px;
   align-items: start;
 }
 
@@ -402,7 +402,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
   border-radius: var(--radius);
   overflow: hidden;
   border: 2px solid var(--border);
-  aspect-ratio: 3/4;
+  aspect-ratio: 4/3;
   transition: border-color 0.2s;
 }
 
@@ -412,7 +412,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top center;
+  object-position: center;
   display: block;
 }
 
@@ -1305,7 +1305,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
   .contact-grid  { grid-template-columns: repeat(2, 1fr); }
   .modal         { grid-template-columns: 1fr; grid-template-rows: auto 1fr; max-height: 92vh; }
   .modal-img     { max-height: 40vh; }
-  .about-grid    { grid-template-columns: 220px 1fr; gap: 40px; }
+  .about-grid    { grid-template-columns: 320px 1fr; gap: 40px; }
 }
 
 @media (max-width: 768px) {
@@ -1330,8 +1330,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
   .nav-toggle { display: flex; }
 
   .about-grid    { grid-template-columns: 1fr; gap: 32px; }
-  .about-left    { flex-direction: row; align-items: center; gap: 20px; }
-  .profile-photo-wrap { width: 120px; height: 160px; flex-shrink: 0; }
+  .about-left    { flex-direction: column; align-items: stretch; gap: 20px; }
+  .profile-photo-wrap { width: 100%; max-width: 560px; height: auto; aspect-ratio: 4/3; margin: 0 auto; }
   .about-stats   { grid-template-columns: repeat(2, 1fr); flex: 1; }
   .projects-grid { grid-template-columns: 1fr; }
   .skills-grid   { grid-template-columns: 1fr; }
@@ -1350,7 +1350,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; }
   .contact-grid { grid-template-columns: 1fr; }
   .hero-actions { flex-direction: column; align-items: center; }
   .about-left   { flex-direction: column; }
-  .profile-photo-wrap { width: 100%; height: auto; aspect-ratio: 3/4; max-width: 200px; margin: 0 auto; }
+  .profile-photo-wrap { width: 100%; height: auto; aspect-ratio: 4/3; max-width: none; margin: 0 auto; }
 }
 
 /* ---- LCA section ---- */
